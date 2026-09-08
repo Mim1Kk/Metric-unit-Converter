@@ -6,16 +6,25 @@ body{
     display:flex;
     justify-content:center;
     align-items:center;
+
+    background:#2c4d7b;
+
+    font-family: "Inter", sans-serif;
 }
 
 #main-container{
     background: #6943FF;
-    height: 730px;
-    width: 550px;
+
+
+    margin: 5em;
+
+    border:3px solid #6440f2;
+    border-radius:20px;
 }
 
 #input-div{
     margin:0;
+
     display:flex;
     flex-direction:column;
     justify-content:center;
@@ -28,13 +37,19 @@ body{
 
 h1{
     white-space: nowrap;
+    font-weight:bolder;
+
+    margin:0;
 }
 
 #unit-num{
     margin:0;
-    width:4em;
+    width: 7.5rem;
     height: 2.5em;
     font-size:2rem;
+    font-weight:bolder;
+
+    margin: 2rem 0;
 
     align-items:center;
     justify-content:center;
@@ -57,21 +72,48 @@ input[type="number"]::-webkit-outer-spin-button, input[type="number"]::-webkit-i
     margin:0;
     background: #1F2937;
 
+    border-bottom:1px solid #B295FF;
+    border-radius:20px;
+
     display:flex;
     flex-direction:column;
     justify-content:center;
     align-items:center;
 
-    padding: 35px 25px; 
+    height: 27.5rem;
+
+    padding: .65rem;
 }
 
 .unit-container{
     background:#273549;
-    margin: 25px 0; 
-    padding: 20px 80px;
     text-align:center;
+
+    height: 6.25rem;
+    width: 31.25rem;
+
+    margin: 1rem;
 }
 
 h3{
     color: #CCC1FF;
+    font-weight:600;
+    font-size: 1.25rem;
 }
+
+p{
+    font-size: 0.85rem;
+    color: white;
+}
+
+button{
+    border:none;
+    border-radius: 5px;
+
+    height: 2.5rem;
+    width: 7.5rem;
+    font-size:1.2rem;
+
+    font-family:inherit;
+}
+

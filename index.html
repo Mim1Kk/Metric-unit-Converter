@@ -3,13 +3,19 @@
 <html lang="en">
     <head>
         <link rel="stylesheet" href="index.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:opsz@14..32&display=swap" rel="stylesheet">
     </head>
     <body>
         <div id="main-container">
             <div id="input-div">
                 <h1>Metric/Imperial Unit Conversion</h1>
                 <input type="number" id="unit-num" min="0">
-                <button>Convert</button>
+                <div id="btn-div">
+                    <button>Convert</button>
+                    <button>Reset</button>
+                </div>
             </div>
             <div id="converted-div">
                 <div class="unit-container" id="lendth-div">
