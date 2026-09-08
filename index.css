@@ -13,12 +13,13 @@ body{
 }
 
 #main-container{
-    background: #6943FF;
+    background: #6440f2;
 
 
     margin: 5em;
 
-    border:3px solid #6440f2;
+    border-bottom:5px solid #151b23;
+    border-right:2px solid #26303b;
     border-radius:20px;
 }
 
@@ -72,7 +73,7 @@ input[type="number"]::-webkit-outer-spin-button, input[type="number"]::-webkit-i
     margin:0;
     background: #1F2937;
 
-    border-bottom:1px solid #B295FF;
+    border-bottom:1px solid #1F2937;
     border-radius:20px;
 
     display:flex;
